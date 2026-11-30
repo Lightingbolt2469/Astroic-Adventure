@@ -8,7 +8,7 @@ A game made in C++ Raylib. You are a alien which wants to go to his planet and d
 3. Clone the project by typing the command "git clone https://github.com/Lightingbolt2469/Astroic-Adventure.git"
 4. Then navigate to the project folder named Astroic-Adventure using the cd command or search it up in your chosen file explorer
 5. After that, run the command "g++ main.cpp -o main -Iinclude -Llib -Wl,-rpath,'$ORIGIN/lib' -lraylib -lm -lpthread -ldl -lrt && ./main"
-6. Lastly run "./main" to play the game. Enjoy 😉
+6. Lastly run "./main" in termial to play the game. Enjoy 😉
 
 NOTE : If you want you can right click on the "main.exe" file and click "Show More Options" and click "Create Shortcut" to create a shortcut icon and drag it in your desktop to play the game by double clicking on the shortcut icon if you want.
 
